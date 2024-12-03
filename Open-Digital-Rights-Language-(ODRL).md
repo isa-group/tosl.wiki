@@ -35,5 +35,18 @@ The ODRL Profile aims to enable clear and precise referencing of **verifiable cr
 
 ### [ODRL for Language Resources](https://cosasbuenas.es/static/odrl-lr/)
 
-ODRL for Language Resources (ODRL-LR) is a specialized extension of the W3C ODRL framework, designed to represent policies and licenses for language resources. It uses RDF for encoding and follows ODRL Profile Best Practices. Developed under the Prêt-à-LLOD project, it provides a tailored vocabulary for common licenses and builds upon the Metashare Rights ontology.
+ODRL for Language Resources (ODRL-LR) is a specialized extension of the W3C ODRL framework, designed to represent **policies and licenses for language resources**. It uses RDF for encoding and follows ODRL Profile Best Practices. Developed under the Prêt-à-LLOD project, it provides a tailored vocabulary for common licenses and builds upon the Metashare Rights ontology.
+
+### [ODRL Regulatory Compliance Profile](https://ai.wu.ac.at/policies/orcp/regulatory-model.html)
+
+The ODRL Regulatory Compliance Profile is a specialised extension aimed at enabling automatic compliance checking of business policies. It supports the representation of regulatory permissions, prohibitions, obligations, and dispensations, often constrained by specific factors like time or location. The primary objective is to provide a framework and vocabularies for expressing these regulatory elements in a way that facilitates automated compliance verification.
+
+
+### [Privacy Paradigm ODRL Profile](https://protect.oeg.fi.upm.es/ppop/ppop.html)
+
+The Privacy Paradigm ODRL Profile (PPOP) extends ODRL, DPV, and related specifications to enhance transparency in privacy and data protection. It defines core concepts such as new entities in the data economy, individual and group rights, organisational duties, and safeguards, drawing on legal and ethical sources. Key Sources:
+
+* Legal: GDPR, DGA, eIDAS 2, DSA, EDPB and Article 29 guidelines, and case law like the WhatsApp Ireland decision.
+* Ethical: AI HLEG, AI Turing, OECD, UNESCO, ECHR, and additional ethical literature.
+
 
