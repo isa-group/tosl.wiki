@@ -27,8 +27,10 @@ DUC is a Rights Expression Language tailored for the **big data** industry. It e
 
 ### [ODRL Profile for Access Control](https://besteves4.github.io/odrl-access-control-profile/oac.html)
 
-The ODRL Profile for Access Control (OAC) defines flexible access rules for decentralized data storage, specifying who can access data and under what conditions. It integrates privacy and data protection terms using the Data Privacy Vocabulary (DPV) to ensure compliance with legal and ethical standards.
+The ODRL Profile for Access Control (OAC) defines flexible access rules for **decentralized data storage**, specifying who can access data and under what conditions. It integrates privacy and data protection terms using the Data Privacy Vocabulary (DPV) to ensure compliance with legal and ethical standards.
 
+### [ODRL VC Profile](https://gitlab.com/gaia-x/lab/policy-reasoning/odrl-vc-profile)
 
+The ODRL Profile aims to enable clear and precise referencing of **verifiable credential claims** within ODRL policies. This allows assignors to enforce policies with trustworthy, verifiable claims from assignees, enhancing trust and confidence in policy enforcement.
 
 
