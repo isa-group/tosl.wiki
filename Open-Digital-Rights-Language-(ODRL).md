@@ -33,4 +33,7 @@ The ODRL Profile for Access Control (OAC) defines flexible access rules for **de
 
 The ODRL Profile aims to enable clear and precise referencing of **verifiable credential claims** within ODRL policies. This allows assignors to enforce policies with trustworthy, verifiable claims from assignees, enhancing trust and confidence in policy enforcement.
 
+### [ODRL for Language Resources](https://cosasbuenas.es/static/odrl-lr/)
+
+ODRL for Language Resources (ODRL-LR) is a specialized extension of the W3C ODRL framework, designed to represent policies and licenses for language resources. It uses RDF for encoding and follows ODRL Profile Best Practices. Developed under the Prêt-à-LLOD project, it provides a tailored vocabulary for common licenses and builds upon the Metashare Rights ontology.
 
