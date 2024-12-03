@@ -1,4 +1,4 @@
-The **Open Digital Rights Language (ODRL)** is a policy expression language designed to represent statements about the use of content and services. It provides a flexible information [model](https://www.w3.org/TR/odrl-model/), [vocabulary](https://www.w3.org/TR/odrl-vocab/) and encoding mechanisms to ensure interoperability. ODRL policies define:
+The **Open Digital Rights Language (ODRL)** is a policy expression language designed to represent statements about the use of content and services. It provides a flexible information [model](https://www.w3.org/TR/odrl-model/), [vocabulary](https://www.w3.org/TR/odrl-vocab/), [Validator and Evaluator](https://odrlapi.appspot.com/) and encoding mechanisms to ensure interoperability. ODRL policies define:
 
 * **Permitted, mandatory and prohibited** actions for specific **assets** that **parties** must comply with.
 * Additional elements such as **restrictions** (e.g. temporal or spatial limits) and duties (e.g. payments) linked to permissions.
@@ -11,9 +11,23 @@ The **Open Digital Rights Language (ODRL)** is a policy expression language desi
 
 ### [ODRL Profile for Data Sovereignty](https://profile.mydata-control.de/ods/)
 
-The ODRL Profile for Data Sovereignty enhances the ODRL core model by introducing terms for expressing usage restrictions, obligations, and modifications. These policies can be converted into technology-specific languages, such as the MYDATA Control Technologies Policy Language, to enable enforcement in systems.
+The ODRL Profile for Data Sovereignty enhances the ODRL core model by introducing terms for expressing usage restrictions, obligations, and modifications. These policies can be converted into **technology-specific languages**, such as the MYDATA Control Technologies Policy Language, to enable enforcement in systems.
 
+### [ODRL IPTC RightsML Standard 2.0](https://www.iptc.org/std/RightsML/2.0/RightsML_2.0-specification.html)
 
+RightsML is an Rights Expression Language designed for the **media industry**, allowing news providers and publishers to annotate media assets with machine-readable instructions detailing permissions and restrictions.
+
+### [ODRL Market Data Profile](https://www.w3.org/2021/md-odrl-profile/v1/)
+
+The Market Data Profile for ODRL extends ODRL with vocabulary and semantics to specify rights and obligations for using **market data**.
+
+### [ODRL Profile Data Usage Control Profile](https://w3c.github.io/odrl/profile-bigdata/)
+
+DUC is a Rights Expression Language tailored for the **big data** industry. It enables news data providers and publishers to annotate data assets with machine-readable instructions that define permissions and restrictions.
+
+### [ODRL Profile for Access Control](https://besteves4.github.io/odrl-access-control-profile/oac.html)
+
+The ODRL Profile for Access Control (OAC) defines flexible access rules for decentralized data storage, specifying who can access data and under what conditions. It integrates privacy and data protection terms using the Data Privacy Vocabulary (DPV) to ensure compliance with legal and ethical standards.
 
 
 
