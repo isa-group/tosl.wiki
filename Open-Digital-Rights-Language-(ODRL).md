@@ -39,7 +39,29 @@ ODRL for Language Resources (ODRL-LR) is a specialized extension of the W3C ODRL
 
 ### [ODRL Regulatory Compliance Profile](https://ai.wu.ac.at/policies/orcp/regulatory-model.html)
 
-The ODRL Regulatory Compliance Profile is a specialised extension aimed at enabling automatic **compliance checking of business policies**. It supports the representation of regulatory permissions, prohibitions, obligations, and dispensations, often constrained by specific factors like time or location. The primary objective is to provide a framework and vocabularies for expressing these regulatory elements in a way that facilitates automated compliance verification.
+The ODRL Regulatory Compliance Profile is a specialised extension aimed at enabling automatic **compliance checking of business policies**. It supports the representation of regulatory permissions, prohibitions, obligations, and dispensations, often constrained by specific factors like time or location. The primary objective is to provide a framework and vocabularies for expressing these regulatory elements in a way that facilitates automated compliance verification. 
+
+Most of its concepts define data processing, with actions such as processing and transferring, and its examples focus on *GDPR compliance*. For example:
+
+```turtle
+<http://example.com/policy:gdpr-article46> a orcp:Set ;
+    odrl:profile <http://example.com/odrl:profile:regulatory-compliance> ;
+    orcp:permission
+	[ odrl:action orcp:Transfer ;
+	  orcp:data orcp:PersonalData ;
+          odrl:predicateConstraint
+		[ odrl:or (
+                        [ odrl:leftOperand orcp:organisationType ;
+                          odrl:operator odrl:isA ;
+                          odrl:rightOperand orcp:InternationalOrganisation
+                        ]
+                        [ odrl:leftOperand orcp:recipientLocation ;
+                          odrl:operator odrl:isA ;
+                          odrl:rightOperand orcp:ThirdCountry
+                        ] )
+		] ;
+        ] .
+```
 
 
 ### [Privacy Paradigm ODRL Profile](https://protect.oeg.fi.upm.es/ppop/ppop.html)
