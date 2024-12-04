@@ -1,6 +1,5 @@
 ## TOSL Ontology Requirements Specification Document
 
----
 
 ### 1. Purpose
 
