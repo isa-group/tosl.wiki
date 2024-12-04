@@ -41,7 +41,7 @@ ODRL for Language Resources (ODRL-LR) is a specialized extension of the W3C ODRL
 
 The ODRL Regulatory Compliance Profile is a specialised extension aimed at enabling automatic **compliance checking of business policies**. It supports the representation of regulatory permissions, prohibitions, obligations, and dispensations, often constrained by specific factors like time or location. The primary objective is to provide a framework and vocabularies for expressing these regulatory elements in a way that facilitates automated compliance verification. 
 
-Most of its concepts define data processing, with actions such as processing and transferring, and its examples focus on *GDPR compliance*. For example:
+Most of its concepts define data processing, with actions such as processing and transferring, and its examples focus on **GDPR compliance**. For example:
 
 ```turtle
 <http://example.com/policy:gdpr-article46> a orcp:Set ;
