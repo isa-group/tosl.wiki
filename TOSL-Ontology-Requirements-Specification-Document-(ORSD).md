@@ -7,7 +7,7 @@ The purpose of this ODRL profile is to encourage the representation of ToS state
 
 ### 2. Scope
 
-The scope of this profile is limited to defining an ODRL profile to detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competition issues, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
+The scope of this profile is limited to defining an ODRL profile to detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competency questions, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
 
 ---
 
@@ -19,16 +19,16 @@ RDF, RDFS
 
 ### 4. Intended End-Users
 
-- **SaaS Providers:** Person 
-- **SaaS Customers:** 
+- **SaaS Providers:** person or organisation that makes its services available to customers. 
+- **SaaS Customers:** person or organisation that subscribes to or acquires services delivered by a SaaS provider.
 
 ---
 
 ### 5. Intended Uses
 
-- **Use 1:** Description of the use...
-- **Use 2:** Description of the use...
-- **Use 3:** Description of the use...
+- **Use 1:** Definition of the set of responsibilities defined in the ToS to perform analysis operations. 
+- **Use 2:** Request obligation, permission and prohibitions from each party.
+- **Use 3:** Identify which statements are potentially unfair, the type and the responsible party.
 
 ---
 
@@ -103,9 +103,5 @@ RDF, RDFS
 #### Datasets
 
 ---
-
-### Caption
-
-*Caption description*
 
 **Label:** `tab:ORSD`
