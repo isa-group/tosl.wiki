@@ -47,11 +47,15 @@ RDF, RDFS
 - CQ3. Is the customer obliged to have the arbitration process in another country?
 - CQ4. Is the provider obliged to ensure that the arbitration process is governed by legislation or is it solely at the discretion of the arbitrator?
 
-**CQG2. YYYY**
+**CQG2. Potentially abusive Governing Law terms**
 
-- CQ4. Competency question 4
-- CQ5. Competency question 5
-- CQ6. Competency question 6
+- CQ5. 
+- CQ6. Is the governing law fixed (e.g., US federal law) and not the same as the consumer's country of residence?
+
+**CQG3. Potentially abusive Content Removal**
+
+- CQ7. 
+
 
 ---
 
