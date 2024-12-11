@@ -38,14 +38,14 @@ RDF, RDFS
 
 - **NFR 1:** 
 
-#### b. Functional Requirements: Groups of Competency Questions
+#### b. Functional Requirements:
 
-**CQG1. XXXX**
+**CQG1. Potentially abusive Arbitration terms**
 
 - CQ1. Is the consumer obligated to participate in arbitration as their only option?
 - CQ2. Does the arbitration term mandate the customer to go to arbitration before taking any legal action?
-- CQ3. 
-
+- CQ3. Is the customer obliged to have the arbitration process in another country?
+- CQ4. Is the provider obliged to ensure that the arbitration process is governed by legislation or is it solely at the discretion of the arbitrator?
 
 **CQG2. YYYY**
 
