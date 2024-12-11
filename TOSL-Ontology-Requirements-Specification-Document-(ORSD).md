@@ -1,27 +1,26 @@
 
 ### 1. Purpose
 
-TODO
+The purpose of this ODRL profile is to encourage the representation of ToS statements in order to identify potentially abusive terms.
 
 ---
 
 ### 2. Scope
 
-TODO
+The scope of this profile is limited to defining an ODRL profile to detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competition issues, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
 
 ---
 
 ### 3. Implementation Language
 
-TODO
+RDF, RDFS
 
 ---
 
 ### 4. Intended End-Users
 
-- **User 1:** Description of the user...
-- **User 2:** Description of the user...
-- **User 3:** Description of the user...
+- **SaaS Providers:** Person 
+- **SaaS Customers:** 
 
 ---
 
@@ -37,17 +36,16 @@ TODO
 
 #### a. Non-Functional Requirements
 
-- **NFR 1:** Description of the requirement...
-- **NFR 2:** Description of the requirement...
-- **NFR 3:** Description of the requirement...
+- **NFR 1:** 
 
 #### b. Functional Requirements: Groups of Competency Questions
 
 **CQG1. XXXX**
 
-- CQ1. Competency question 1
-- CQ2. Competency question 2
-- CQ3. Competency question 3
+- CQ1. Is the consumer obligated to participate in arbitration as their only option?
+- CQ2. Does the arbitration term mandate the customer to go to arbitration before taking any legal action?
+- CQ3. 
+
 
 **CQG2. YYYY**
 
