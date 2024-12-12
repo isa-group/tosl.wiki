@@ -98,26 +98,26 @@ RDF, RDFS
 |--------------------|-----------|
 | Dispute Resolution | 3         |
 | Arbitration        | 5         |
-| litigation         | 1         |
+| Litigation         | 1         |
 | Law                | 5         |
 | Country            | 4         |
 | Remove             | 3         |
 | Reason             | 3         |
 | Notice             | 3         |
 | Retrieve/download  | 1         |
-| consent            | 1         |
-| by using           | 1         |
-| terms              | 2         |
-| jurisdiction       | 2         |
-| contract           | 9         |
-| liability          | 4         |
-| damage             | 3         |
-| provider           | 19        |
-| customer           | 12        |
-| modify             | 3         |
-| terminate          | 4         |
-| modify             | 3        |
-| cause/justification| 1        |
+| Consent            | 1         |
+| By using           | 1         |
+| Terms              | 2         |
+| Jurisdiction       | 2         |
+| Contract           | 9         |
+| Liability          | 4         |
+| Damage             | 3         |
+| Provider           | 19        |
+| Customer           | 12        |
+| Modify             | 3         |
+| Terminate          | 4         |
+| Modify             | 3         |
+| Cause/Justification| 1         |
 
 ---
 
