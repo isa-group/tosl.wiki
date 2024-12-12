@@ -42,8 +42,8 @@ RDF, RDFS
 
 **CQG1. Potentially abusive Arbitration terms**
 
-- CQ1. Must the consumer participate in arbitration as their sole option?
-- CQ2. Must the arbitration term require the customer to pursue arbitration before initiating any legal action?
+- CQ1. In the event of a dispute, is arbitration the only option of the customer?
+- CQ2. Must the arbitration term require the customer to pursue arbitration before initiating litigation?
 - CQ3. Must the customer engage in arbitration in another country?
 - CQ4. May the provider refuse to ensure that the arbitration process is governed by a specific law, leaving it solely at the discretion of the arbitrator?
 
@@ -74,7 +74,7 @@ RDF, RDFS
 - CQ15. Is the provider exempt from liability for damage or loss?
 - CQ16. Is the provider exempt from liability for damages caused by malware or malicious software?
 - CQ17. Is the provider exempt from liability by general phrases such as ‘to the maximum degree permitted by law’ in the contract?
-- CQ18. Is the supplier exempt from liability for gross negligence or wilful damage?
+- CQ18. Is the provider exempt from liability for gross negligence or wilful damage?
 
 **CQG7. Potentially abusive Unilateral Modification**
 
@@ -94,48 +94,44 @@ RDF, RDFS
 
 #### a. Terms from Competency Questions + Frequency
 
-| Term   | Frequency |
-|--------|-----------|
-| Term1  | Freq1     |
-| Term2  | Freq2     |
-| Term3  | Freq3     |
-| Term4  | Freq4     |
-| Term5  | Freq5     |
-| Term6  | Freq6     |
-| Term7  | Freq7     |
-| Term8  | Freq8     |
-
-#### b. Terms from Answers + Frequency
-
-| Term   | Frequency |
-|--------|-----------|
-| Term1  | Freq1     |
-| Term2  | Freq2     |
-| Term3  | Freq3     |
-| Term4  | Freq4     |
-| Term5  | Freq5     |
-| Term6  | Freq6     |
-| Term7  | Freq7     |
-| Term8  | Freq8     |
-
-#### c. Objects
-
-- Object 1
-- Object 2
-- Object 3
-- Object 4
-- Object 5
+| Term               | Frequency |
+|--------------------|-----------|
+| Dispute Resolution | 3         |
+| Arbitration        | 5         |
+| litigation         | 1         |
+| Law                | 5         |
+| Country            | 4         |
+| Remove             | 3         |
+| Reason             | 3         |
+| Notice             | 3         |
+| Retrieve/download  | 1         |
+| consent            | 1         |
+| by using           | 1         |
+| terms              | 2         |
+| jurisdiction       | 2         |
+| contract           | 9         |
+| liability          | 4         |
+| damage             | 3         |
+| provider           | 19        |
+| customer           | 12        |
+| modify             | 3         |
+| terminate          | 4         |
+| modify             | 3        |
+| cause/justification| 1        |
 
 ---
 
 ### 8. Non-Ontological Resources
 
+- [Loss](https://link.springer.com/article/10.1007/s10603-015-9303-7)
+- [CLAUDETTE](https://link.springer.com/article/10.1007/s10506-019-09243-2)
+- [UCTD](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A31993L0013)
+
 ---
 ### 9. Ontological Resources
 
-#### Ontologies
-
-#### Datasets
+- [odrl-model](https://www.w3.org/TR/odrl-model/)
+- [odrl-vocab](https://www.w3.org/TR/odrl-vocab/)
 
 ---
 
