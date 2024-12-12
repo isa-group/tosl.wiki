@@ -61,31 +61,31 @@ RDF, RDFS
 
 **CQG4. Potentially abusive Contract by Using**
 
-- CQ12. Must the customer give consent to be legally bound by the terms solely by using the provider's service?
+- CQ11. Must the customer give consent to be legally bound by the terms solely by using the provider's service?
 
 **CQG5. Potentially abusive Jurisdictions**
 
-- CQ13. Is the provider not specifying the jurisdiction for the resolution of disputes in the contract?
-- CQ14. Must the customer resolve disputes in a different city, state, or country from their residence as required by the jurisdiction term?
+- CQ12. Is the provider not specifying the jurisdiction for the resolution of disputes in the contract?
+- CQ13. Must the customer resolve disputes in a different city, state, or country from their residence as required by the jurisdiction term?
 
 **CQG6. Potentially abusive Limitation of Liability**
 
-- CQ15. Is the provider exempt from liability for damage or loss?
-- CQ16. Is the provider exempt from liability for damages caused by malware or malicious software?
-- CQ17. Is the provider exempt from liability by general phrases such as ‘to the maximum degree permitted by law’ in the contract?
-- CQ18. Is the provider exempt from liability for gross negligence or wilful damage?
+- CQ14. Is the provider exempt from liability for damage or loss?
+- CQ15. Is the provider exempt from liability for damages caused by malware or malicious software?
+- CQ16. Is the provider exempt from liability by general phrases such as ‘to the maximum degree permitted by law’ in the contract?
+- CQ17. Is the provider exempt from liability for gross negligence or wilful damage?
 
 **CQG7. Potentially abusive Unilateral Modification**
 
-- CQ19. May the provider unilaterally modify the contract?
-- CQ20. Must the provider give notice before making changes to the contract?
-- CQ21. May the customer not terminate the contract if they disagree with the provider's changes?
+- CQ18. May the provider unilaterally modify the contract?
+- CQ19. Must the provider give notice before making changes to the contract?
+- CQ20. May the customer not terminate the contract if they disagree with the provider's changes?
 
 **CQG8. Potentially abusive Unilateral Termination**
 
-- CQ22. Can the provider terminate the contract unilaterally? 
-- CQ23. Must the provider specific reasons be given or is termination without cause permissible?
-- CQ24. Must the provider give notice to the customer before termination of the contract?
+- CQ21. Can the provider terminate the contract unilaterally? 
+- CQ22. Must the provider specific reasons be given or is termination without cause permissible?
+- CQ23. Must the provider give notice to the customer before termination of the contract?
 
 ---
 
