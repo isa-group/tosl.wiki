@@ -57,16 +57,15 @@ RDF, RDFS
 - CQ7. Must the service provider specify reasons for content removal in the contract?
 - CQ8. May the service provider exercise full discretion to remove the customer's content without providing reasons?
 - CQ9. Must the service provider give prior notice to the customer before removing content?
-- CQ10. May the customer retrieve their content before the service provider removes it?
+- CQ10. Is the customer prohibited from retrieving their content once the service provider decides to remove it?
 
 **CQG4. Potentially abusive Contract by Using**
 
-- CQ11. In what ways must the customer provide consent to the terms of a contract?
-- CQ12. Must the customer be legally bound by the terms solely by using the provider's service?
+- CQ12. Must the customer give consent to be legally bound by the terms solely by using the provider's service?
 
 **CQG5. Potentially abusive Jurisdictions**
 
-- CQ13. Does the provider specify the jurisdiction in the contract for dispute resolution?
+- CQ13. Is the provider not specifying the jurisdiction for the resolution of disputes in the contract?
 - CQ14. Must the customer resolve disputes in a different city, state, or country from their residence as required by the jurisdiction term?
 
 **CQG6. Potentially abusive Limitation of Liability**
@@ -80,7 +79,7 @@ RDF, RDFS
 
 - CQ19. May the provider unilaterally modify the contract?
 - CQ20. Must the provider give notice before making changes to the contract?
-- CQ21. May the customer terminate the contract if they disagree with the provider's changes?
+- CQ21. May the customer not terminate the contract if they disagree with the provider's changes?
 
 **CQG8. Potentially abusive Unilateral Termination**
 
@@ -109,11 +108,11 @@ RDF, RDFS
 | By using           | 1         |
 | Terms              | 2         |
 | Jurisdiction       | 2         |
-| Contract           | 9         |
+| Contract           | 8         |
 | Liability          | 4         |
 | Damage             | 3         |
 | Provider           | 19        |
-| Customer           | 12        |
+| Customer           | 11        |
 | Modify             | 3         |
 | Terminate          | 4         |
 | Modify             | 3         |
