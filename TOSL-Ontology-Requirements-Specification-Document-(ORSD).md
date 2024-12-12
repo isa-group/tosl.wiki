@@ -42,20 +42,51 @@ RDF, RDFS
 
 **CQG1. Potentially abusive Arbitration terms**
 
-- CQ1. Is the consumer obligated to participate in arbitration as their only option?
-- CQ2. Does the arbitration term mandate the customer to go to arbitration before taking any legal action?
-- CQ3. Is the customer obliged to have the arbitration process in another country?
-- CQ4. Is the provider obliged to ensure that the arbitration process is governed by legislation or is it solely at the discretion of the arbitrator?
+- CQ1. Must the consumer participate in arbitration as their sole option?
+- CQ2. Must the arbitration term require the customer to pursue arbitration before initiating any legal action?
+- CQ3. Must the customer engage in arbitration in another country?
+- CQ4. May the provider refuse to ensure that the arbitration process is governed by a specific law, leaving it solely at the discretion of the arbitrator?
 
 **CQG2. Potentially abusive Governing Law terms**
 
-- CQ5. 
-- CQ6. Is the governing law fixed (e.g., US federal law) and not the same as the consumer's country of residence?
+- CQ5. May the provider require the governing law to be fixed (e.g., US federal law) and different from the consumer's country of residence?
 
 **CQG3. Potentially abusive Content Removal**
 
-- CQ7. 
+- CQ6. May the service provider remove the customer's content?
+- CQ7. Must the service provider specify reasons for content removal in the contract?
+- CQ8. May the service provider exercise full discretion to remove the customer's content without providing reasons?
+- CQ9. Must the service provider give prior notice to the customer before removing content?
+- CQ10. May the customer retrieve their content before the service provider removes it?
 
+**CQG4. Potentially abusive Contract by Using**
+
+- CQ11. In what ways must the customer provide consent to the terms of a contract?
+- CQ12. Must the customer be legally bound by the terms solely by using the provider's service?
+
+**CQG5. Potentially abusive Jurisdictions**
+
+- CQ13. Does the provider specify the jurisdiction in the contract for dispute resolution?
+- CQ14. Must the customer resolve disputes in a different city, state, or country from their residence as required by the jurisdiction term?
+
+**CQG6. Potentially abusive Limitation of Liability**
+
+- CQ15. Is the provider exempt from liability for damage or loss?
+- CQ16. Is the provider exempt from liability for damages caused by malware or malicious software?
+- CQ17. Is the provider exempt from liability by general phrases such as ‘to the maximum degree permitted by law’ in the contract?
+- CQ18. Is the supplier exempt from liability for gross negligence or wilful damage?
+
+**CQG7. Potentially abusive Unilateral Modification**
+
+- CQ19. May the provider unilaterally modify the contract?
+- CQ20. Must the provider give notice before making changes to the contract?
+- CQ21. May the customer terminate the contract if they disagree with the provider's changes?
+
+**CQG8. Potentially abusive Unilateral Termination**
+
+- CQ22. Can the provider terminate the contract unilaterally? 
+- CQ23. Must the provider specific reasons be given or is termination without cause permissible?
+- CQ24. Must the provider give notice to the customer before termination of the contract?
 
 ---
 
