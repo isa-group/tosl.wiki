@@ -9,7 +9,7 @@ The purpose of this ODRL profile is to encourage the representation of ToS state
 
 The scope of this profile is limited to defining an ODRL profile to detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competency questions, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
 
-
+The development of this model is limited to European Directive on Unfair Contract Terms and the types identified by Loos et al. and Lippi et al. Although this directive proposes a non-exhaustive list of potentially unfair terms, it is the main means employed by the European Union to put an end to unfairness in online contracts. 
 
 ---
 
@@ -44,50 +44,53 @@ RDF, RDFS
 
 **CQG1. Potentially abusive Arbitration terms**
 
-- CQ1. In the event of a dispute, is arbitration the only option of the customer?
-- CQ2. Must the arbitration term require the customer to pursue arbitration before initiating litigation?
-- CQ3. Must the customer engage in arbitration in another country?
-- CQ4. May the provider refuse to ensure that the arbitration process is governed by a specific law, leaving it solely at the discretion of the arbitrator?
+- CQ1. In the event of a dispute, is participation in arbitration fully optional for the consumer?
+- CQ2. Does the arbitration term make arbitration mandatory before any court action can be taken?
+- CQ3. Does the arbitration term require arbitration to take place in another country?
+- CQ4. Is the arbitration process based on established law, or is it solely at the arbitrator's discretion?
 
 **CQG2. Potentially abusive Governing Law terms**
 
-- CQ5. May the provider require the governing law to be fixed (e.g., US federal law) and different from the consumer's country of residence?
+- CQ5. What law is specified to govern disputes arising from the contract?
+- CQ6. Is the governing law fixed (e.g., US federal law) and not the same as the consumer's country of residence?
 
 **CQG3. Potentially abusive Content Removal**
 
-- CQ6. May the service provider remove the customer's content?
-- CQ7. Must the service provider specify reasons for content removal in the contract?
-- CQ8. May the service provider exercise full discretion to remove the customer's content without providing reasons?
-- CQ9. Must the service provider give prior notice to the customer before removing content?
-- CQ10. Is the customer prohibited from retrieving their content once the service provider decides to remove it?
+- CQ7. Can the service provider remove the consumer's content?
+- CQ8. Are specific reasons for content removal explicitly stated in the contract?
+- CQ9. Does the service provider have full discretion to remove content without providing reasons?
+- CQ10. Is prior notice required to be given to the user before content removal?
+- CQ11. Can the consumer retrieve the content before removal?
 
 **CQG4. Potentially abusive Contract by Using**
 
-- CQ11. Must the customer give consent to be legally bound by the terms solely by using the provider's service?
+- CQ12. In what ways does the consumer provide consent to the terms of a contract?
+- CQ13. Is the user legally bound by terms just by using the service?
 
 **CQG5. Potentially abusive Jurisdictions**
 
-- CQ12. Is the provider not specifying the jurisdiction for the resolution of disputes in the contract?
-- CQ13. Must the customer resolve disputes in a different city, state, or country from their residence as required by the jurisdiction term?
+- CQ14. What is the specified jurisdiction in the contract for dispute resolution?
+- CQ15. Does the jurisdiction term require dispute resolution in a different city, state, or country from the consumer's residence?
 
 **CQG6. Potentially abusive Limitation of Liability**
 
-- CQ14. Is the provider exempt from liability for damage or loss?
-- CQ15. Is the provider exempt from liability for damages caused by malware or malicious software?
-- CQ16. Is the provider exempt from liability by general phrases such as ‘to the maximum degree permitted by law’ in the contract?
-- CQ17. Is the provider exempt from liability for gross negligence or wilful damage?
+- CQ16. Does the contract state that the provider is liable for any damages or losses?
+- CQ17. Is the provider not liable for damages incurred by malware or harmful software, as stated in the contract?
+- CQ18. Does the contract contain blanket phrases like "to the fullest extent permissible by law" to limit liability?
+- CQ19. Are there provisions in the contract where the provider disclaims liability for physical injuries, health issues, or loss of life?
+- CQ20. Does the contract attempt to exempt the provider from liability for gross negligence or intentional damage?
 
 **CQG7. Potentially abusive Unilateral Modification**
 
-- CQ18. May the provider unilaterally modify the contract?
-- CQ19. Must the provider give notice before making changes to the contract?
-- CQ20. May the customer not terminate the contract if they disagree with the provider's changes?
+- CQ21. Is the provider allowed to modify the contract unilaterally?
+- CQ22. Does the contract require the provider to give notice before making changes?
+- CQ23. Can the consumer terminate the contract if they disagree with the changes made by the provider?
 
 **CQG8. Potentially abusive Unilateral Termination**
 
 - CQ21. Can the provider terminate the contract unilaterally? 
-- CQ22. Must the provider specific reasons be given or is termination without cause permissible?
-- CQ23. Must the provider give notice to the customer before termination of the contract?
+- CQ22. Does it specify specific causes, or termination is allowed without justified cause?
+- CQ23. Is the provider required to give notice before terminating the contract?
 
 ---
 
