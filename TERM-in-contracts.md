@@ -9,3 +9,4 @@
 | **Justia** | A pivotal word, phrase, or clause, particularly in establishing the aim and extent of an agreement. A clause is a separate section within a written document. | |
 | **Restatement (Second) of Contracts** |  | |
 | **Chitty on Contracts** |  | |
+| **Aranzadi** | La **interpretación del contrato -o de cláusulas contractuales-** es la labor de averiguación y comprensión del sentido y alcance del consentimiento, es decir, de las declaraciones de voluntad de las partes contratantes. Las **cláusulas abusivas** son todas aquellas estipulaciones no negociadas individualmente, así como todas aquellas prácticas no consentidas expresamente que, en contra de las exigencias de la buena fe, causen, en perjuicio del consumidor y usuario, un desequilibrio importante en los derechos y obligaciones de las partes que se deriven del contrato.||
