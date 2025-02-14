@@ -3,8 +3,7 @@
 | **Source** | **Definition** | **Year** | 
 |------------|---------|------------------|
 | **Black’s Law Dictionary** |  | |
-| **Garner’s Dictionary of Legal Usage** | term, as a plural (terms), “conditions or stipulations limiting what is proposed to be granted or done” (OED).
-terms has increasingly been used as an elliptical form of terms of the contract or terms of payment  | |
+| **Garner’s Dictionary of Legal Usage** | term, as a plural (terms), “conditions or stipulations limiting what is proposed to be granted or done” (OED). terms has increasingly been used as an elliptical form of terms of the contract or terms of payment  | |
 | **Oxford Dictionary of Law** | "Any provision forming part of a contract. A term may be either a condition, a warranty, or an innominate term, depending on its importance, and either an express term or an implied term, depending on its form" | 2003 |
 | **Cornell LII (Legal Information Institute)** | A term can also be used to refer to a clause or provision in a contract or deal, a stipulation or condition agreed upon between parties to the contract. For instance: A lease may have a clause establishing that the tenant may not have any pets in the leased property. A no-pets-clause would be one of the terms provided in the lease. |Last reviewed in January of 2025|
 | **Justia** | A pivotal word, phrase, or clause, particularly in establishing the aim and extent of an agreement. A clause is a separate section within a written document. | |
