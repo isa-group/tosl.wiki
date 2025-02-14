@@ -9,7 +9,3 @@
 | **Justia** | A pivotal word, phrase, or clause, particularly in establishing the aim and extent of an agreement. A clause is a separate section within a written document. | |
 | **Restatement (Second) of Contracts** |  | |
 | **Chitty on Contracts** |  | |
-| **Principles of Contract Law (Stone & Devenney)** |  | |
-| **McKendrick’s Contract Law (Oxford Law Series)** |  | |
-| **UK Legislation (Contracts Act, Consumer Rights Act, etc.)** |  | |
-| **US Uniform Commercial Code (UCC) - Article 2** |  | |
