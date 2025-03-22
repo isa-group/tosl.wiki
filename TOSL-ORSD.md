@@ -1,13 +1,13 @@
 
 ### 1. Purpose
 
-The purpose of this ODRL profile is to encourage the representation of ToS statements in order to identify potentially abusive terms.
+The purpose of this ODRL profile is to encourage the representation of ToS statements in order to automatically identify potentially abusive terms.
 
 ---
 
 ### 2. Scope
 
-The scope of this profile is limited to defining an ODRL profile to detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competency questions, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
+The scope of this profile is limited to defining an ODRL profile to automatically detect unfair terms. The elements introduced will serve one of the following purposes: (i) to establish classes to address competency questions, such as dispute resolution or limitations of liability; (ii) to provide actions to support the obligations and rights typically outlined in the ToS; (iii) to introduce vocabulary elements to support the ToS restrictions typically provided; and (iv) to define elements and relationships necessary to determine the responsibilities and limitations of the parties involved.
 
 The development of this model is limited to European Directive on Unfair Contract Terms and the types identified by Loos et al. and Lippi et al. Although this directive proposes a non-exhaustive list of potentially unfair terms, it is the main means employed by the European Union to put an end to unfairness in online contracts. 
 
