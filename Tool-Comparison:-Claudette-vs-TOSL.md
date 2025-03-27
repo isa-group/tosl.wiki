@@ -41,7 +41,7 @@ The contract does not contain any clauses related to Arbitration that could be c
   _"This Agreement will be governed by and construed in accordance with the laws of The Netherlands, and the parties irrevocably consent to the exclusive jurisdiction of the courts of The Netherlands with respect to any action or suit arising out of or pertaining to this Agreement (except where local law requires)."_
 
   - **Claudette**: Detected  
-  - **TOSL**: Not detected  
+  - **TOSL**: Detected  
   - **Justification**: This clause refers to the applicable law—in this case, Netherlands Law. However, it explicitly allows for the application of local law where required. For that reason, it should not be considered unfair under consumer protection standards.
 
 </details>
@@ -63,7 +63,7 @@ The contract does not contain any clauses related to Contract by Using that coul
   _"This Agreement will be governed by and construed in accordance with the laws of The Netherlands, and the parties irrevocably consent to the exclusive jurisdiction of the courts of The Netherlands with respect to any action or suit arising out of or pertaining to this Agreement (except where local law requires)."_
 
   - **Claudette**: Detected  
-  - **TOSL**: Not detected  
+  - **TOSL**: Detected  
   - **Justification**: This clause defines the jurisdiction as the courts of The Netherlands. However, it includes an exception for cases where local law requires otherwise. Therefore, it respects the consumer's right to litigate in their country of residence and should not be considered unfair.
 
 </details>
@@ -154,14 +154,14 @@ The contract does not contain any clauses related to Contract by Using that coul
 | Type of Potentially Unfair Clause | Claudette (Number of Clauses) | TOSL (Number of Clauses) |
 |-----------------------------------|-----------------------------|------------------------|
 | Arbitration                       | 0                           | 0                      |
-| Choice of Law                     | 1                           | 0                      |
+| Choice of Law                     | 1                           | 1                      |
 | Content Removal                   | 0                           | 0                      |
 | Contract by Use                   | 0                           | 0                      |
-| Jurisdiction                      | 1                           | 0                      |
+| Jurisdiction                      | 1                           | 1                      |
 | Limitation of Liability           | 1                           | 2                      |
 | Unilateral Change                 | 1                           | 1                      |
 | Unilateral Termination            | 3                           | 3                      |
-| **Total**                         | **7**                       | **6**             |
+| **Total**                         | **7**                       | **8**             |
 
 ---
 
